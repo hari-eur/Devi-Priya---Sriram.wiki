@@ -1,4 +1,4 @@
-Welcome to the Devi-Priya---Sriram wiki!
+
 
 
 #include<stdio.h>
